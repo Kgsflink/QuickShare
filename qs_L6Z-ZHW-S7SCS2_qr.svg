@@ -1,0 +1,7 @@
+<!-- QuickShare QR for: qs://10.0.3.156:8765/L6Z-ZHW-S7SCS2 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="220">
+<rect width="200" height="220" fill="white"/>
+<text x="10" y="20" font-size="10">QuickShare QR</text>
+<text x="10" y="40" font-size="8">qs://10.0.3.156:8765/L6Z-ZHW-S</text>
+<!-- Install libqrencode for real QR codes -->
+</svg>
